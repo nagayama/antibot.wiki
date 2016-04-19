@@ -6,6 +6,5 @@
   "http://i.imgur.com/6grf9qK.jpg",
   "https://pbs.twimg.com/media/B0Wr2MlCQAEMLqR.jpg:large",
   "https://pbs.twimg.com/media/B0WkBIBCIAIfJq4.jpg:large",
-  "http://htn.to/motemen",
-  "http://31.media.tumblr.com/d0ee0fe7bd6e9325bb5170d979f73aac/tumblr_napeh8twhR1qbwsi4o1_500.png"
+  "http://htn.to/motemen"
 ]
