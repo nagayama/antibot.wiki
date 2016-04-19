@@ -1,6 +1,5 @@
 [
   "https://pbs.twimg.com/media/BtpKHsIIMAAVBOH.jpg:large",
-  "https://pbs.twimg.com/media/BzW8zUACQAEO9Ez.jpg:large",
   "https://pbs.twimg.com/media/B0WdRD4CEAEdv1X.png:large",
   "https://pbs.twimg.com/media/B0WfedGCcAEwl4B.png:large",
   "https://pbs.twimg.com/media/B5A0XCKCIAEHEnW.jpg:large",
