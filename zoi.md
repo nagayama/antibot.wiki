@@ -5,7 +5,6 @@
   "https://pbs.twimg.com/media/B5A0XCKCIAEHEnW.jpg:large",
   "http://i.imgur.com/6grf9qK.jpg",
   "https://pbs.twimg.com/media/B0Wr2MlCQAEMLqR.jpg:large",
-  "http://33.media.tumblr.com/daa079c5164d11ca37c25eb766de9de3/tumblr_ndtv1bLZ3A1qd1ozgo1_1280.jpg",
   "https://pbs.twimg.com/media/B0WkBIBCIAIfJq4.jpg:large",
   "http://htn.to/motemen",
   "http://31.media.tumblr.com/d0ee0fe7bd6e9325bb5170d979f73aac/tumblr_napeh8twhR1qbwsi4o1_500.png"
